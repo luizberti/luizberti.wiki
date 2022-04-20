@@ -2,3 +2,4 @@
 - [XY Problem](https://xyproblem.info)
 - [Don't Ask to Ask](https://dontasktoask.com)
 - [Asking Smart Questions](http://www.catb.org/esr/faqs/smart-questions.html)
+- [The Codex of Cognitive Biases](https://upload.wikimedia.org/wikipedia/commons/6/65/Cognitive_bias_codex_en.svg)
