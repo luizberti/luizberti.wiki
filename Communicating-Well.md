@@ -1,0 +1,4 @@
+- [BLUF: Bottom Line Up Front](https://en.wikipedia.org/wiki/BLUF_(communication))
+- [XY Problem](https://xyproblem.info)
+- [Don't Ask to Ask](https://dontasktoask.com)
+- [Asking Smart Questions](http://www.catb.org/esr/faqs/smart-questions.html)
