@@ -14,6 +14,7 @@
 **TODO**
 - Maybe move SSH directory into `$XDG_HOME`?
 - Maybe add support for hardware security keys (e.g. YubiKey) with `-t ed25519-sk`?
+- Maybe add a section on SSH certificates?
 
 
 ## Make user a passwordless sudoer non-interactively
