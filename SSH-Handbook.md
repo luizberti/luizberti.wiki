@@ -11,7 +11,7 @@
 > - All were tested and should work with _Bash 4.4+_, other shells are not supported.
 > - **All multiline snippets are _"copy-pastable"_ directly into the shell.**
 
-### TODO
+**TODO**
 - Maybe move SSH directory into `$XDG_HOME`?
 - Maybe add support for hardware security keys (e.g. YubiKey) with `-t ed25519-sk`?
 
