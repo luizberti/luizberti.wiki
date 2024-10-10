@@ -1,9 +1,9 @@
 ## Kernel
 ### Sources
-- [mainline](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git)
-- [linux-next](https://git.kernel.org/pub/scm/linux/kernel/git/next/linux-next.git)
-- [linux-stable](https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git)
-- [linux-firmware](https://git.kernel.org/pub/scm/linux/kernel/git/firmware/linux-firmware.git)
+- [`mainline`](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git)
+- [`linux-next`](https://git.kernel.org/pub/scm/linux/kernel/git/next/linux-next.git)
+- [`linux-stable`](https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git)
+- [`linux-firmware`](https://git.kernel.org/pub/scm/linux/kernel/git/firmware/linux-firmware.git)
 
 
 ## `sysconf`
