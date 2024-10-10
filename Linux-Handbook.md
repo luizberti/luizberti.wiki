@@ -15,3 +15,7 @@
 ### Sources
 - https://github.com/systemd/systemd
 - https://github.com/systemd/systemd-stable
+
+
+## Misc
+- https://git.kernel.org/pub/scm/libs/klibc/klibc.git
