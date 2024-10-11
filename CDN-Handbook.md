@@ -15,3 +15,7 @@
 - [0] https://hpbn.co/building-blocks-of-tcp/#slow-start
 - [1] https://endtimes.dev/why-your-website-should-be-under-14kb-in-size/
 - [2] https://www.cdnplanet.com/blog/initcwnd-settings-major-cdn-providers/
+
+
+## Caching
+- https://hazelweakly.me/blog/cache-me-not-cache-me-cache-me-not/
