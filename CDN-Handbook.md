@@ -19,3 +19,4 @@
 
 ## Caching
 - https://hazelweakly.me/blog/cache-me-not-cache-me-cache-me-not/
+- https://calpaterson.com/ttl-hell.html
