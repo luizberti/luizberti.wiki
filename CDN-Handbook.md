@@ -12,9 +12,9 @@
 7. This budget needs to account for all uncompressed HTTP headers + a possibly compressed body;
 
 ### References
-- [0] https://hpbn.co/building-blocks-of-tcp/#slow-start
-- [1] https://endtimes.dev/why-your-website-should-be-under-14kb-in-size/
-- [2] https://www.cdnplanet.com/blog/initcwnd-settings-major-cdn-providers/
+0. https://hpbn.co/building-blocks-of-tcp/#slow-start
+0. https://endtimes.dev/why-your-website-should-be-under-14kb-in-size/
+0. https://www.cdnplanet.com/blog/initcwnd-settings-major-cdn-providers/
 
 
 ## Caching
@@ -27,8 +27,8 @@
 - Maybe this can be used to enable eBPF visibility into TLSed Redbean traffic
 
 ### References
-- https://docs.kernel.org/networking/tls-offload.html
-- https://github.com/oracle/ktls-utils (userland handshake agent)
+0. https://docs.kernel.org/networking/tls-offload.html
+0. https://github.com/oracle/ktls-utils (userland handshake agent)
 
 
 # Solution Handbooks
