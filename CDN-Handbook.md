@@ -29,3 +29,9 @@
 ### References
 - https://docs.kernel.org/networking/tls-offload.html
 - https://github.com/oracle/ktls-utils (userland handshake agent)
+
+
+# Solution Handbooks
+## [Envoy](https://github.com/envoyproxy/envoy)
+## [Varnish](https://varnish-cache.org/)
+## [Redbean](https://redbean.dev/)
