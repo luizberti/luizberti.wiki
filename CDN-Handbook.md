@@ -20,3 +20,7 @@
 ## Caching
 - https://hazelweakly.me/blog/cache-me-not-cache-me-cache-me-not/
 - https://calpaterson.com/ttl-hell.html
+
+
+## kTLS
+- https://docs.kernel.org/networking/tls-offload.html
