@@ -26,5 +26,6 @@
 - Maybe this can be used to add TLS to Varnish
 - Maybe this can be used to enable eBPF visibility into TLSed Redbean traffic
 
+### References
 - https://docs.kernel.org/networking/tls-offload.html
 - https://github.com/oracle/ktls-utils (userland handshake agent)
