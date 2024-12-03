@@ -9,6 +9,7 @@
 ## `sysconf`
 ### Network
 - [Always set `TCP_NODELAY`](https://brooker.co.za/blog/2024/05/09/nagle.html)
+- [`SO_LINGER`](https://blog.netherlabs.nl/articles/2009/01/18/the-ultimate-so_linger-page-or-why-is-my-tcp-not-reliable)
 
 
 ## `systemd`
