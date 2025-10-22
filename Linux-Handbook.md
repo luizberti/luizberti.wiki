@@ -20,3 +20,5 @@
 
 ## Misc
 - https://git.kernel.org/pub/scm/libs/klibc/klibc.git
+- earlyoom + zram (especially when we disable swap which we pretty much ALWAYS want to do)
+- vm.overcommit + a bunch of other ideas (this comment is cool https://news.ycombinator.com/item?id=45662841)
