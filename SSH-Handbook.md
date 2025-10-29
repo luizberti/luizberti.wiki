@@ -25,7 +25,7 @@
 0. You need to set the `user` variable to the user this operation should take effect on;
 1. This operation needs to be performed by a user who is already a non-interactive sudoer,
    or by the `root` user itself by stripping the `sudo` from the second command;
-2. Provided the conditions from nº 2 are satisfied, this command runs non-interactively;
+2. Provided the conditions from nº 1 are satisfied, this command runs non-interactively;
 3. `visudo` validates that the edit hasn't corrupted the sudoers file, as it's dangerous
    to edit the file without it. If the edit fails validation, this command will error;
 4. Setting $EDITOR to `tee -a` causes `visudo` to open it, rather than an interactive
