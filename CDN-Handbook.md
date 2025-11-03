@@ -1,3 +1,6 @@
+## Networks in the wild
+- https://blog.cloudflare.com/measuring-network-connections-at-scale/
+
 ## Website Delivery
 0. Optimizing for worst case delivery means using the default protocols (TCP/TLS over IPv4) with either default or more
    restrictive parameters. No QUIC or generous buffer sizes are considered in this analysis;
